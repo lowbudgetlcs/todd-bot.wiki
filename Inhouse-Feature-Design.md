@@ -36,6 +36,7 @@ Future improvements include:
 - MMR is taken into account
 - LBLCS cosmetic spice
 - Schmeckle giveaway?
+  - To have parity between stream elements loyalty points / whatever we use we can have a twitch reward that converts twitch channel points into schmeckles
 
 Open Questions:
 
