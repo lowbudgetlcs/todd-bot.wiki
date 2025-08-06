@@ -43,7 +43,7 @@ Open Questions:
 - What UX flow would be good to have?
 
 
-Pros: LBLCS will own this process from start to finish, can extend / customize anything to our liking
-Cons: Will take developer time and upkeep. Will not be as fleshed out as other products from the start. 
+## Pros: LBLCS will own this process from start to finish, can extend / customize anything to our liking
+## Cons: Will take developer time and upkeep. Will not be as fleshed out as other products from the start. 
 
 End goal: Hit the whip and nae nae same time
